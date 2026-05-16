@@ -97,7 +97,7 @@ EOF
 )
 
 if [ "$FORMAT" = "csv" ]; then
-    REPORT="total,pass,fail,skip,pass_rate
+    REPORT="total_tests,passed,failed,skipped,pass_rate
 $TOTAL,$PASS,$FAIL,$SKIP,$PASS_RATE"
 fi
 
