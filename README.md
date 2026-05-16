@@ -1,4 +1,4 @@
-# RISC-V Log Analyzer
+# RISC-V Log Analysis Toolkit
 
 A shell-based log analysis tool developed for MEDS Module 1.
 
