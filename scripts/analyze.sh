@@ -53,7 +53,7 @@ while [[ $# -gt 0 ]]; do
     esac
 done
 
-log "Parsing log file..."
+log "Calculating statistics..."
 
 TOTAL=$(grep -c "TEST START" "$LOG_FILE" || true)
 PASS=$(grep -c "TEST PASS" "$LOG_FILE" || true)
